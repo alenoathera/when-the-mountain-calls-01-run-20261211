@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover-encounter.png", "query": "?shot=cover&seed=4201" },
+  { "name": "2-start-clue.png", "query": "?shot=start&seed=4201" },
+  { "name": "3-return-changed.png", "query": "?shot=return&seed=4201" },
+  { "name": "4-run-end.png", "query": "?shot=end&seed=4201" }
+]
